@@ -1,0 +1,17 @@
+
+
+### 참고 사이트
+  1.  Jetson TK1 개발자 사이트
+https://developer.nvidia.com/jetson-tk1#source=pr
+
+  2. Jetson TK1 Support 사이트
+https://developer.nvidia.com/jetson-tk1-support
+
+  3.  Jetson TK1 Developer Forum
+https://devtalk.nvidia.com/default/board/139/embedded-systems/
+
+  4. Official WiKi 사이트
+http://elinux.org/Jetson_TK1
+
+  5. Jetson TX1 개발자 사이트
+https://developer.nvidia.com/embedded/buy/jetson-tx1-devkit
