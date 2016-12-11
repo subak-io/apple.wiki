@@ -6,4 +6,4 @@
 
 ### 참조
  * http://download.qt.io/archive/qt/5.5/5.5.1/
- * 
+ * sdl2 install (>sudo apt-get install sdl2-dev)
