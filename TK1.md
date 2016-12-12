@@ -5,8 +5,9 @@
 
   * [TP-Link AC600 install](http://askubuntu.com/questions/726569/tp-link-ac600-driver-on-ubuntu-14-04-lts-x64)
 
-  * SW update
+  * Ubuntu SW Center update
 
+  * [Wifi install](http://distrustsimplicity.net/articles/nvidia-jetson-tk1-wifi/)
 
 ## 개발
  
