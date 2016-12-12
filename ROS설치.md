@@ -3,6 +3,7 @@
   * Linux4Tegra OS 설치 (Ubuntu 14.04기반 + driver)
  * [ROS Indigo 설치](http://wiki.ros.org/indigo/Installation/UbuntuARM)
   *  https://github.com/mavlink/mavros/issues/240
+ * [MAVROS for Pixhawk](http://dev.px4.io/ros-mavros-installation.html)
 
 ### 참고
  * http://wiki.ros.org/NvidiaJetsonTK1
