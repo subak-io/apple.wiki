@@ -1,7 +1,9 @@
 ### 설치
   *  [Quick Start Guide](http://developer.download.nvidia.com/embedded/L4T/r21_Release_v5.0/l4t_quick_start_guide.txt?autho=1478929542_44eb0d21717bf838813a3363ac0eac51&file=l4t_quick_start_guide.txt)
 
- * [configure app install](https://gist.github.com/jetsonhacks/9259acbd31b2dfc6dfe6#file-configurejetson-sh)
+  * [configure app install](https://gist.github.com/jetsonhacks/9259acbd31b2dfc6dfe6#file-configurejetson-sh)
+
+  * [TP-Link AC600 install](http://askubuntu.com/questions/726569/tp-link-ac600-driver-on-ubuntu-14-04-lts-x64)
 
 ## 개발
  
