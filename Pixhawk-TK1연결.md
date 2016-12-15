@@ -1,4 +1,10 @@
 ### 준비
+ * [JetsonFTDI Install](https://github.com/jetsonhacks/buildJetsonFTDIModule)
+
+
+***
+
+
  * [Pixhawk <-> Onboard 연결](http://ardupilot.org/dev/docs/odroid-via-mavlink.html)
  * [Serial Terminal](https://pixhawk.ethz.ch/tutorials/serial_terminal)
  * [Odroid Onboard](https://pixhawk.org/peripherals/onboard_computers/odroid_u3)
