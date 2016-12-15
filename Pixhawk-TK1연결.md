@@ -1,6 +1,7 @@
 ### 준비
  * [JetsonFTDI Install](https://github.com/jetsonhacks/buildJetsonFTDIModule)
-
+ * Test
+   * >screen /dev/ttyUSB0 15600 8N1
 
 ***
 
