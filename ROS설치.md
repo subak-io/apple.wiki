@@ -5,5 +5,11 @@
   *  https://github.com/mavlink/mavros/issues/240
  * [MAVROS for Pixhawk](http://dev.px4.io/ros-mavros-installation.html)
 
+## Run
+ * px4.launch 
+   * fcu_url, /dev/ttyUSB0:57600
+ * run
+   > roslaunch mavros px4.launch
+
 ### 참고
  * http://wiki.ros.org/NvidiaJetsonTK1
