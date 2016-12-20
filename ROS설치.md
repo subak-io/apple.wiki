@@ -12,7 +12,7 @@
    > source devel/setup.bash
    > roslaunch mavros px4.launch
  * SYS_COMPANION
-   * 
+   * baud 921600 in SYS_COMPANION mode
 
 ### 참고
  * http://wiki.ros.org/NvidiaJetsonTK1
