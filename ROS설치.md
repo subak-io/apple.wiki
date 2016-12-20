@@ -9,7 +9,10 @@
  * px4.launch 
    * fcu_url, /dev/ttyUSB0:57600
  * run
+   > source devel/setup.bash
    > roslaunch mavros px4.launch
+ * SYS_COMPANION
+   * 
 
 ### 참고
  * http://wiki.ros.org/NvidiaJetsonTK1
