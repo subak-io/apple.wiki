@@ -1,3 +1,7 @@
+### 준비
+ * Intel 노트북
+   * Ubuntu 14.04 or Ubuntu 16.04
+
 ### 구성
  * https://github.com/mavlink/qgroundcontrol
  *  버튼 추가
