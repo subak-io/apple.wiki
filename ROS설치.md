@@ -4,7 +4,8 @@
  * [ROS Indigo 설치](http://wiki.ros.org/indigo/Installation/UbuntuARM)
   *  https://github.com/mavlink/mavros/issues/240
  * [MAVROS for Pixhawk](http://dev.px4.io/ros-mavros-installation.html)
-
+ * build (mavlink subak version)
+   * > catkin config --cmake-args -DMAVLINK_DIALECT=subak
 ## Run
  * px4.launch 
    * fcu_url, /dev/ttyUSB0:57600
