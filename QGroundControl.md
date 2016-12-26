@@ -3,7 +3,7 @@
    * Ubuntu 14.04 or Ubuntu 16.04
 
 ### 구성
- * https://github.com/mavlink/qgroundcontrol
+ * 소스 다운받기
    * > git clone --recursive https://github.com/mavlink/qgroundcontrol.git
  *  버튼 추가
     *  Onboard system으로 Shutdown msg  전달  구현
