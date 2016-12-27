@@ -7,9 +7,11 @@
 
   * Ubuntu SW Center update
 
+  * [Hack Wifi Driver Install](https://github.com/jetsonhacks/buildJetsonModules)
+
   * [Wifi install](http://distrustsimplicity.net/articles/nvidia-jetson-tk1-wifi/)
 
-  * [Onboard WiFi Config](https://pixhawk.org/peripherals/onboard_computers/access_point)
+  * [Pixhawk Onboard WiFi Config](https://pixhawk.org/peripherals/onboard_computers/access_point)
 
 ## 개발
  
