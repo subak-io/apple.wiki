@@ -1,6 +1,10 @@
 ### 준비
  * Intel 노트북
    * Ubuntu 14.04 or Ubuntu 16.04
+ * QGC 3.0으로 개발 (최신버전 3.02에서는 Mavlink 2.0을 사용)
+   * > git clone https://github.com/mavlink/qgroundcontrol.git
+   * > git checkout origin/Stable_V3.0
+   * > git submodule update --init --recursive
 
 ### 구성
  * 소스 다운받기
