@@ -6,6 +6,7 @@
    * > cd qgroundcontrol
    * > git checkout origin/Stable_V3.0
    * > git submodule update --init --recursive
+   * > sudo apt-get install libsdl-dev
 
 ### 구성
  * 소스 다운받기
