@@ -16,5 +16,25 @@
  * SYS_COMPANION
    * baud 921600 in SYS_COMPANION mode
 
+### Source
+ * Add ardupilotmega.xml
+ * mavros.cpp
+```c++
+if (gcs_link) {
+		// setup GCS link bridge
+		gcs_link->message_received_cb = [this, fcu_link](const mavlink_message_t *msg, const Framing framing) {
+			//add mavlink_message_t 
+			if(msg->msgid == 199){//MAVLINK_MSG_ID_SUBAK_COMMAND){
+				ROS_INFO("---------------------------");
+       			ROS_INFO("SUBAK Command Received!!");
+       			ROS_INFO("---------------------------");
+			}
+			fcu_link->send_message_ignore_drop(msg);
+		};
+
+		gcs_link_diag.set_connection_status(true);
+	}
+```
+
 ### 참고
  * http://wiki.ros.org/NvidiaJetsonTK1
