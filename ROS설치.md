@@ -18,6 +18,43 @@
 
 ### Source
  * Add ardupilotmega.xml
+
+### MAVRos Indigo/Jade
+ * mavros.h
+```c++
+class MavRos
+{
+//...
+	void subak_cb(const mavlink_message_t *mmsg, uint8_t sysid, uint8_t compid);
+//...
+};
+```
+
+ * mavros.cpp
+```c++
+MAVRos::MavRos() {
+//...
+if (gcs_link) {
+		// Add for handling subak cmd
+		gcs_link->message_received.connect(
+			boost::bind(&MavRos::subak_cb, this, _1, _2, _3));
+//....
+}
+
+void MavRos::subak_cb(const mavlink_message_t *mmsg, uint8_t sysid, uint8_t compid){
+            if(mmsg->msgid == MAVLINK_MSG_ID_SUBAK_COMMAND){//MAVLINK_MSG_ID_SUBAK_COMMAND){
+                ROS_INFO("---------------------------");
+                ROS_INFO("SUBAK Command Received!!");
+                ROS_INFO("---------------------------");
+                //Please add system call for dual OS
+                // Here!
+            }
+}
+
+
+```
+
+### MAVRos Kinetic
  * mavros.cpp
 ```c++
 if (gcs_link) {
