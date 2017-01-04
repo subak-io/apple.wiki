@@ -22,7 +22,7 @@
    * baud 921600 in SYS_COMPANION mode
 
 ### Source
- * Add ardupilotmega.xml
+ * Add src/mavlink/message_definitions/v1.0/ardupilotmega.xml
 
 ### MAVRos Indigo/Jade
  * mavros.h
