@@ -10,6 +10,11 @@
 ### Run
  * px4.launch 
    * fcu_url, /dev/ttyUSB0:57600
+   * px4.launch file edit 
+``
+	<arg name="fcu_url" default="/dev/ttyUSB0:57600" />
+	<arg name="gcs_url" default="udp://:14556@GCS_IP:14550" />
+``
  * run
    * > source devel/setup.bash
    * > roslaunch mavros px4.launch
