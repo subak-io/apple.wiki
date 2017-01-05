@@ -8,6 +8,8 @@
    * > git submodule update --init --recursive
    * > sudo apt-get install libsdl-dev
 
+ * [ardupilotmega.xml download](https://www.amazon.com/clouddrive/share/qYCDLjlFpfi40i3smc5rytF4sjDB5yQxkiwH8WQpjFC?ref_=cd_ph_share_link_copy)
+
 ### 구성
  * 소스 다운받기
    * > git clone --recursive https://github.com/mavlink/qgroundcontrol.git
