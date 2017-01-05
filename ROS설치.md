@@ -25,6 +25,7 @@
 
 ### Source
  * Add src/mavlink/message_definitions/v1.0/ardupilotmega.xml
+ * https://github.com/subaklab/mavlink/tree/master/message_definitions/v1.0
 
 ### MAVRos Indigo/Jade
  * mavros.h
