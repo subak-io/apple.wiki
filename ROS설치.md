@@ -25,6 +25,23 @@
 
 ### Source
  * Add src/mavlink/message_definitions/v1.0/ardupilotmega.xml
+```
+<enums>
+    	 <enum name="SUBAK_CMD">
+              <description>Crash Onboard Command</description>
+              <entry value="1" name="SUBAK_CMD_CRASH_ONBOARD"></entry>
+          </enum>
+    </enums>
+    <!-- use common.xml messages -->
+    <messages>
+		<message id="199" name="SUBAK_COMMAND">
+			<description>This message encodes a crash command of onboard.</description>
+			<field type="uint8_t" name="cmd">Command of SUBAK. 1 indicates let onboard crash.
+			</field>
+		</message>
+</messages>
+```
+
  * https://github.com/subaklab/mavlink/tree/master/message_definitions/v1.0
 
 ### MAVRos Indigo/Jade
