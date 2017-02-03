@@ -22,3 +22,9 @@ http://elinux.org/Jetson_TK1
 
   5. Jetson TX1 개발자 사이트
 https://developer.nvidia.com/embedded/buy/jetson-tx1-devkit
+
+  6. elinux
+http://elinux.org/Jetson_TK1
+
+  7. Download
+https://developer.nvidia.com/embedded/downloads
