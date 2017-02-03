@@ -33,3 +33,6 @@ https://developer.nvidia.com/embedded/downloads
 ```
 $ sudo apt-get install linux-firmware
 ```
+
+ 9. Cuda Install
+https://gist.github.com/jetsonhacks/6da905e0675dcb5cba6f
