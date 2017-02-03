@@ -30,6 +30,6 @@ http://elinux.org/Jetson_TK1
 https://developer.nvidia.com/embedded/downloads
 
   8. intel wifi
-'''
+```
 $ sudo apt-get install linux-firmware
-'''
+```
