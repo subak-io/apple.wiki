@@ -33,6 +33,8 @@ https://developer.nvidia.com/embedded/downloads
 ```
 $ sudo apt-get install linux-firmware
 ```
+  9. Tegra R21
+https://developer.nvidia.com/linux-tegra-rel-21
 
  9. Cuda Install
 https://gist.github.com/jetsonhacks/6da905e0675dcb5cba6f
